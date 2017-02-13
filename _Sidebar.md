@@ -1,1 +1,1 @@
-![Picture](https://pbs.twimg.com/profile_images/816709637105807360/eQvQdGin.jpg)
+![Picture](http://cdn.churchm.ag/wp-content/uploads/2011/12/hacker-stock-photo-2.jpg)
